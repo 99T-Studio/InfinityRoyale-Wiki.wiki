@@ -1,0 +1,1 @@
+Aqui nesse repositório vc pode achar informações que você precisa saber sobre o jogo.
